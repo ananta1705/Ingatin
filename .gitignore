@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.secret
+secrets/
+*.sqlite
+*.db
+*.sql.bak
+
+# AI Agent / Skills / Instructions
+AGENTS.md
+CLAUDE.md
+.agents/
+.agent/
+.claude/
+.gemini/
+.cursor/
+.windsurf/
+.codex/
+**/SKILL.md
+
+# Build outputs & TypeScript cache
+backend/dist/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Coverage and logs
+coverage/
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db

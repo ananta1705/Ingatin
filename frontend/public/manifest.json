@@ -1,0 +1,17 @@
+{
+  "name": "Ingatin — Kalender, To-Do & Pengingat Harian",
+  "short_name": "Ingatin",
+  "description": "Semua deadline dan rutinitasmu, satu tempat, tidak ada yang terlewat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF3E0",
+  "theme_color": "#1F6FD1",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
